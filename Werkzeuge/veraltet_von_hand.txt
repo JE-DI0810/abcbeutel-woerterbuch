@@ -1,0 +1,5 @@
+# Veraltete Verbformen, die Wiktionary nicht als veraltet kennzeichnet (bekommen Formnote 6).
+# Je Zeile: Grundform: Form Form …   (Kleinschreibung wie in Wiktionary)
+# Vorschläge zur Durchsicht: Abschnitt „mehrere Konjugationstabellen“ in Woerterbuch/haeufigkeit/pruefung.txt
+fragen: frug frugst frugen frugt früge frügest frügst frügen früget frügt
+backen: buk bukst buken bukt büke bükest bükst büken büket bükt

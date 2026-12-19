@@ -1,0 +1,16 @@
+# Wörter, die immer gültig bleiben, auch wenn das Wiktionary sie nur als
+# Name oder Abkürzung kennt (z. B. Berufe, die zugleich Nachnamen sind). Ein Wort je Zeile.
+AH
+ALU
+BOY
+GEISSLER
+LEISTER
+PECHER
+SCHERER
+BERGMANN
+HAFNER
+ZIEGLER
+BOYS
+ACHTZIGER
+SUND
+NOBELPREIS

@@ -1,0 +1,16 @@
+large_de.msgpack.gz – deutsche Worthäufigkeiten aus wordfreq 3.1.1 (PyPI, Datei wordfreq/data/large_de.msgpack.gz,
+Paket-Prüfsumme sha256 4b1c6ecf…97473 geprüft am 13.12.2026). Stand der Daten: etwa 2021, nicht mehr fortgeführt.
+
+Quelle:   Robyn Speer (2022). rspeer/wordfreq: v3.0. Zenodo. https://doi.org/10.5281/zenodo.7199437
+Lizenz:   Programmcode Apache 2.0; die Daten dürfen unter Creative Commons Namensnennung – Weitergabe unter gleichen
+          Bedingungen 4.0 (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/deed.de) weitergegeben werden.
+
+wordfreq enthält Daten aus: Google Books Ngrams (http://books.google.com/ngrams), Leeds Internet Corpus
+(University of Leeds), Wikipedia, ParaCrawl, OPUS OpenSubtitles 2018 (Daten von OpenSubtitles.org), SUBTLEX-DE
+(Marc Brysbaert, Matthias Buchmeier, Markus Conrad, Arthur M. Jacobs, Jens Bölte und Andrea Böhl (2011), frei verfügbar;
+wissenschaftlicher Nachweis: https://doi.org/10.1027/1618-3169/a000123; Bezug über das Center for Reading Research
+der Universität Gent, https://crr.ugent.be/) sowie Twitter-Statistiken.
+
+Wird etwas davon in der App gezeigt oder weitergegeben, gehören Quelle und Lizenz dazu (wie bei Wiktionary).
+
+wordfreq_de.tsv entsteht daraus mit Werkzeuge/wordfreq_lesen.py (WORT <TAB> Zipf-Wert, Großbuchstaben).

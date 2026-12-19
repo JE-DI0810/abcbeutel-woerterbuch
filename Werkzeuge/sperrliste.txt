@@ -1,0 +1,15 @@
+# Wörter, die das Wörterbuch zwar kennt, die aber nur Abkürzungen oder
+# Bruchstücke fremdsprachiger Wendungen sind. Ein Wort je Zeile.
+# Am 12.12.2026 von Hand ergänzt (Namen, die das Wiktionary auch als Substantiv führt)
+ad
+al
+de
+dpa
+dpi
+dubio
+eo
+et
+min
+van
+ada
+ken
